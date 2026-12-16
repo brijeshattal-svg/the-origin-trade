@@ -1,0 +1,80 @@
+{
+  "slug": "cardamom-exports",
+  "title": "India's Spice Exports Fell. One Spice Went the Other Way.",
+  "category": "Export economics",
+  "spice": "Small Cardamom",
+  "origin_region": "Idukki & Western Ghats, Kerala / Tamil Nadu",
+  "publication_date": "2026-04-01",
+  "research_date": "2026-12-16",
+  "primary_source_url": "https://www.indianspices.com/box2info.html",
+  "supporting_sources": [
+    "https://www.indianspices.com/box2info.html",
+    "https://www.ibef.org/news/india-is-turning-its-spice-legacy-into-big-export-money-cardamom-shipments-cross-us-413-million-as-ginger-pepper-curry-products-also-record-growth"
+  ],
+  "verified_claims": [
+    {
+      "id": "overall_fy25",
+      "metric": "Overall Indian spice export value (FY2024-25)",
+      "value": 4722.65,
+      "unit": "USD million",
+      "formatted": "$4,722.65 million",
+      "source_url": "https://www.indianspices.com/box2info.html"
+    },
+    {
+      "id": "overall_fy26",
+      "metric": "Overall Indian spice export value (FY2025-26)",
+      "value": 4430.90,
+      "unit": "USD million",
+      "formatted": "$4,430.90 million",
+      "source_url": "https://www.indianspices.com/box2info.html"
+    },
+    {
+      "id": "cardamom_fy25",
+      "metric": "Small cardamom export value (FY2024-25)",
+      "value": 184.65,
+      "unit": "USD million",
+      "formatted": "$184.65 million",
+      "source_url": "https://www.indianspices.com/box2info.html"
+    },
+    {
+      "id": "cardamom_fy26",
+      "metric": "Small cardamom export value (FY2025-26)",
+      "value": 413.24,
+      "unit": "USD million",
+      "formatted": "$413.24 million",
+      "source_url": "https://www.indianspices.com/box2info.html"
+    },
+    {
+      "id": "cardamom_growth",
+      "metric": "Small cardamom export value growth (FY2024-25 to FY2025-26)",
+      "value": 124,
+      "unit": "percent",
+      "formatted": "approximately 124%",
+      "source_url": "https://www.ibef.org/news/india-is-turning-its-spice-legacy-into-big-export-money-cardamom-shipments-cross-us-413-million-as-ginger-pepper-curry-products-also-record-growth"
+    }
+  ],
+  "guardrails": [
+    "Export value figures measure USD export receipts, NOT export volume, price realization, or farmer income.",
+    "Do not claim demand or supply shifts caused the growth unless independently verified."
+  ],
+  "search_social_evidence": {
+    "observed": "Published in Spices Board India official trade summary (indianspices.com/box2info.html) and IBEF trade news.",
+    "inferred": "Strong B2B interest among Indian exporters, importers, and agri-founders comparing category divergence."
+  },
+  "competitor_references": [
+    "Macro trade breakdown reels contrasting headline basket contraction with single-commodity breakout."
+  ],
+  "visual_opportunities": [
+    "Animated bar chart comparing Overall Spice Exports ($4,722.65M -> $4,430.90M) vs Small Cardamom ($184.65M -> $413.24M).",
+    "Animated +124% growth callout in Turmeric Yellow on Charcoal Black.",
+    "Clear trade-nuance motion card distinguishing export value from volume and farmer income."
+  ],
+  "scores_seed": {
+    "trend_velocity": 17,
+    "audience_relevance": 19,
+    "evidence_quality": 20,
+    "hook_potential": 19,
+    "visual_potential": 9,
+    "freshness": 9
+  }
+}

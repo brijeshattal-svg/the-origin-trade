@@ -40,17 +40,17 @@ jobs:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
         run: |
           if [ -n "${{ github.event.inputs.topic }}" ]; then
-            python make.py "${{ github.event.inputs.topic }}"
+            python make.py --topic "${{ github.event.inputs.topic }}"
           else
-            python make.py
+            python make.py --topic auto
           fi
 
-      - name: Commit generated MP4, social pack, and updated memory
+      - name: Commit generated MP4, captions, thumbnail, and audit report
         run: |
           git config user.name "origin-trade-bot"
           git config user.email "bot@theorigintrade.local"
-          git add output/ memory/topics.json
+          git add output/ reports/
           if ! git diff --cached --quiet; then
-            git commit -m "chore: generate daily Origin Trade reel"
+            git commit -m "chore: generate daily OriginTrade reel"
             git push
           fi

@@ -1,0 +1,78 @@
+{
+  "slug": "cardamom-exports",
+  "title": "India's Spice Exports Fell. One Spice Went the Other Way.",
+  "central_idea": "India's overall spice export value declined in FY2025-26 while small cardamom export value surged ~124% to $413.24M—a reminder to track category-level export value separately from volume or farm income.",
+  "hook_selection": {
+    "candidates": [
+      {
+        "angle": "Data Contrast",
+        "hook": "India's overall spice exports fell. One green spice jumped 124 percent."
+      },
+      {
+        "angle": "Counter-Intuitive Gap",
+        "hook": "India's spice export basket dipped last year, except for one breakout crop."
+      },
+      {
+        "angle": "Trade Insider",
+        "hook": "Small cardamom exports crossed 413 million dollars while overall spice exports slipped."
+      }
+    ],
+    "selected_hook": "India's overall spice exports fell. One green spice jumped 124 percent.",
+    "selection_rationale": "Immediate 2-second contrast between total export contraction and 124% small cardamom growth, using verified Spices Board India and IBEF figures without inventing causes."
+  },
+  "scenes": [
+    {
+      "scene_number": 1,
+      "role": "hook",
+      "spoken_text": "India's overall spice exports fell. One green spice jumped 124 percent.",
+      "visual_mode": "motion_contrast",
+      "headline_overlay": "INDIA'S SPICE EXPORTS FELL.",
+      "sublabel_overlay": "ONE SPICE WENT THE OTHER WAY.",
+      "media_query": "green cardamom pods spice"
+    },
+    {
+      "scene_number": 2,
+      "role": "macro_decline",
+      "spoken_text": "Spices Board India shows total spice export value fell from 4,722.65 million dollars in 2024-25 to 4,430.90 million in 2025-26.",
+      "visual_mode": "motion_bar_decline",
+      "headline_overlay": "OVERALL SPICE EXPORT VALUE",
+      "sublabel_overlay": "$4,722.65M (FY25)  →  $4,430.90M (FY26)",
+      "media_query": ""
+    },
+    {
+      "scene_number": 3,
+      "role": "breakout_growth",
+      "spoken_text": "Meanwhile, small cardamom export value jumped about 124 percent, from 184.65 million dollars to 413.24 million.",
+      "visual_mode": "motion_bar_surge",
+      "headline_overlay": "SMALL CARDAMOM EXPORT VALUE",
+      "sublabel_overlay": "$184.65M  →  $413.24M  (+124%)",
+      "media_query": ""
+    },
+    {
+      "scene_number": 4,
+      "role": "trade_nuance",
+      "spoken_text": "Important note: these numbers measure dollar export value, not shipping volume, unit price, or farmer income.",
+      "visual_mode": "motion_guardrail",
+      "headline_overlay": "READ THE DATA LIKE A TRADER",
+      "sublabel_overlay": "USD EXPORT VALUE  ≠  VOLUME OR FARMER INCOME",
+      "media_query": ""
+    },
+    {
+      "scene_number": 5,
+      "role": "payoff_cta",
+      "spoken_text": "Category divergence is where real trade signals hide. Follow OriginTrade for India's spice trade decoded.",
+      "visual_mode": "motion_endcard",
+      "headline_overlay": "ORIGINTRADE",
+      "sublabel_overlay": "INDIA'S SPICE TRADE DECODED",
+      "media_query": ""
+    }
+  ],
+  "sources": [
+    "https://www.indianspices.com/box2info.html",
+    "https://www.ibef.org/news/india-is-turning-its-spice-legacy-into-big-export-money-cardamom-shipments-cross-us-413-million-as-ginger-pepper-curry-products-also-record-growth"
+  ],
+  "instagram_caption": "India's overall spice export value dipped from $4,722.65M (FY24-25) to $4,430.90M (FY25-26) — while small cardamom export value surged ~124% from $184.65M to $413.24M (Spices Board India / IBEF). Note: these figures measure USD export value, not volume or farmer income. #OriginTrade #IndianSpices #SpiceExports #Cardamom #AgriTrade",
+  "youtube_title": "India's Spice Exports Fell—Why Cardamom Surged 124% #Shorts",
+  "youtube_description": "Spices Board India & IBEF data decoded: overall spice export value ($4,722.65M -> $4,430.90M) vs small cardamom ($184.65M -> $413.24M, ~124% value growth).\nSources: https://www.indianspices.com/box2info.html\n#OriginTrade #SpiceExports #Cardamom",
+  "x_post": "India's overall spice export value slipped from $4,722.65M (FY24-25) to $4,430.90M (FY25-26). Small cardamom export value went the other way: $184.65M -> $413.24M (~124% growth, Spices Board India). Key nuance: export value != volume or farmer income."
+}

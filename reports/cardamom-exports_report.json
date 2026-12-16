@@ -1,0 +1,31 @@
+{
+  "slug": "cardamom-exports",
+  "passed": true,
+  "checks": {
+    "claims_verified_with_sources": true,
+    "resolution_1080x1920": true,
+    "video_codec_h264": true,
+    "audio_codec_aac": true,
+    "audio_audible": true,
+    "no_black_frames": true,
+    "no_accidental_silence": true,
+    "duration_in_target": true,
+    "captions_and_thumbnail_present": true
+  },
+  "metrics": {
+    "duration_seconds": 47.27,
+    "file_size_bytes": 2678151,
+    "mean_volume_db": -25.3,
+    "max_volume_db": -10.9,
+    "black_segments_detected": 0,
+    "long_silences_detected": 0,
+    "topic_score_total": 93,
+    "verified_claims_matched": 5,
+    "sources": [
+      "https://www.indianspices.com/box2info.html",
+      "https://www.ibef.org/news/india-is-turning-its-spice-legacy-into-big-export-money-cardamom-shipments-cross-us-413-million-as-ginger-pepper-curry-products-also-record-growth"
+    ]
+  },
+  "failures": [],
+  "generated_at": "2026-12-16T10:15:18.723419+00:00"
+}
