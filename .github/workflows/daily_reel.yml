@@ -1,0 +1,56 @@
+name: Daily Origin Trade Reel
+
+on:
+  schedule:
+    # Run daily at 08:30 IST (03:00 UTC)
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: "Optional custom spice export topic (leave blank for auto-trend)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  generate-reel:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install system FFmpeg & fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run one-command video pipeline
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+        run: |
+          if [ -n "${{ github.event.inputs.topic }}" ]; then
+            python make.py "${{ github.event.inputs.topic }}"
+          else
+            python make.py
+          fi
+
+      - name: Commit generated MP4, social pack, and updated memory
+        run: |
+          git config user.name "origin-trade-bot"
+          git config user.email "bot@theorigintrade.local"
+          git add output/ memory/topics.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: generate daily Origin Trade reel"
+            git push
+          fi

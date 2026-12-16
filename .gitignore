@@ -1,0 +1,17 @@
+# Secrets (NEVER commit .env!)
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Intermediate build artifacts (keep final output/*.mp4 committed!)
+assets/tmp/
+*.tmp
+.DS_Store
+Thumbs.db
