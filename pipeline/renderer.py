@@ -99,19 +99,16 @@ def create_brand_overlay(spice: str, out_png: Path) -> Path:
         alpha = int(185 * (t**1.2))
         draw.line([(0, y), (VIDEO_WIDTH, y)], fill=(10, 8, 6, alpha))
 
-    # Brand badge pill
-    pill_box = [64, 72, VIDEO_WIDTH - 64, 152]
-    draw.rounded_rectangle(pill_box, radius=24, fill=(18, 14, 10, 190), outline=(224, 168, 56, 220), width=2)
+    # Subtle sleek brand watermark pill at top (kept minimal so the footage dominates)
+    pill_box = [310, 68, VIDEO_WIDTH - 310, 126]
+    draw.rounded_rectangle(pill_box, radius=28, fill=(14, 11, 8, 175), outline=(224, 168, 56, 200), width=2)
 
     try:
-        font_brand = ImageFont.truetype("arialbd.ttf" if os.name == "nt" else "DejaVuSans-Bold.ttf", 28)
-        font_spice = ImageFont.truetype("arialbd.ttf" if os.name == "nt" else "DejaVuSans-Bold.ttf", 34)
+        font_brand = ImageFont.truetype("arialbd.ttf" if os.name == "nt" else "DejaVuSans-Bold.ttf", 24)
     except Exception:
         font_brand = ImageFont.load_default()
-        font_spice = ImageFont.load_default()
 
-    draw.text((92, 96), BRAND_TAGLINE, fill=(242, 196, 86, 255), font=font_brand)
-    draw.text((68, 174), f"ORIGIN FILE: {spice.upper()}", fill=(255, 250, 240, 235), font=font_spice)
+    draw.text((VIDEO_WIDTH // 2, 97), "THE ORIGIN TRADE", fill=(245, 205, 95, 255), font=font_brand, anchor="mm")
 
     overlay.save(out_png, format="PNG")
     return out_png

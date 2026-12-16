@@ -42,8 +42,9 @@ def write_episode_script(client: genai.Client, brief: TrendBrief) -> EpisodeScri
     """Generate a high-retention 9:16 script, visual storyboard, and social copy."""
     facts_text = "\n".join(f"- {f}" for f in brief.key_facts)
 
-    prompt = f"""You are the Head Viral Scriptwriter for "{BRAND_NAME}", a short-form video page
-revealing how Indian origin spices power global food and export markets.
+    prompt = f"""You are the Lead Trade Educator & Viral Scriptwriter for "{BRAND_NAME}", a short-form
+video page teaching real-world Indian spice export knowledge: grading standards, lab specs,
+port logistics, GI-tag premiums, and FOB-to-retail margins.
 
 EPISODE BRIEF:
 - Topic: {brief.topic}
@@ -55,15 +56,16 @@ EPISODE BRIEF:
 {facts_text}
 
 CRAFT RULES (CRITICAL FOR HIGH SCORE):
-1. Story Structure (32–40 seconds total, 75–95 words total spoken):
-   - Beat 1 (hook): MUST stop the scroll in the first 2 seconds. Sharp contrast, number, or surprising trade truth. Under 12 words.
-   - Beat 2 (origin): Ground it in the exact Indian soil/town/harvest ritual.
-   - Beat 3 (secret): Why quality/chemistry/GI-tag makes this origin unbeatable.
-   - Beat 4 (export_math): Global buyers, price premium, or supply-chain surprise.
-   - Beat 5 (payoff_cta): Crisp takeaway + natural CTA to follow "{BRAND_NAME}" for the next origin story.
+1. Story Structure (32–42 seconds total, 80–100 words total spoken):
+   - Beat 1 (hook): Scroll-stopping export truth or price gap in the first 2 seconds. Under 13 words.
+   - Beat 2 (origin): Exact Indian mandi/growing belt and harvest grade (e.g., TGSEB, Teja S17, Lakadong 7% curcumin, 8mm bold).
+   - Beat 3 (secret): Technical export spec buyers check (moisture %, piperine/volatile oil, ASTA cleanliness, pesticide MRLs).
+   - Beat 4 (export_math): Real trade economics — farmgate vs Kochi/Guntur mandi vs FOB port vs overseas buyer markup.
+   - Beat 5 (payoff_cta): Sharp export lesson + CTA: "Follow {BRAND_NAME} for real spice export breakdowns."
 2. Spoken copy ONLY in `spoken_text`: no emojis, no brackets, no "[pause]", no hashtags. Short punchy sentences for crisp voiceover and huge captions.
 3. Visual style consistency across all 5 `image_prompt` fields:
-   "Editorial macro food & trade photography, warm golden-amber and deep espresso shadows, rich texture, vertical 9:16 framing, 35mm lens, NO text or watermarks in the image."
+   "Editorial documentary photography of Indian spice trade and export logistics, natural warm sunlight, sharp macro detail, vertical 9:16 framing, NO text or watermarks in the image."
+   Also provide clean 2-3 word `pexels_query` terms (used for stock/Wikimedia real photo search too, e.g. "black pepper spices", "cargo container ship", "spice market India", "pepper plantation").
 4. Generate exactly 5 scenes.
 
 Return JSON matching the schema."""
