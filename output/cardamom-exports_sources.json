@@ -5,7 +5,7 @@
   "spice": "Small Cardamom",
   "origin_region": "Idukki & Western Ghats, Kerala / Tamil Nadu",
   "publication_date": "2026-04-01",
-  "research_date": "2026-12-16",
+  "research_date": "2026-12-17",
   "primary_source_url": "https://www.indianspices.com/box2info.html",
   "supporting_sources": [
     "https://www.indianspices.com/box2info.html",
@@ -58,7 +58,7 @@
     "Do not claim demand or supply shifts caused the growth unless independently verified."
   ],
   "search_social_evidence": {
-    "observed": "Published in Spices Board India official trade summary (indianspices.com/box2info.html) and IBEF trade news. | Live check: Google Trends RSS items=20, Spices Board HTTP=reachable.",
+    "observed": "Published in Spices Board India official trade summary (indianspices.com/box2info.html) and IBEF trade news. | Live check: Google Trends RSS items=20, Spices Board HTTP=unreachable (ReadTimeout).",
     "inferred": "Strong B2B interest among Indian exporters, importers, and agri-founders comparing category divergence."
   },
   "competitor_references": [
