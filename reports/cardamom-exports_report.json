@@ -14,7 +14,7 @@
   },
   "metrics": {
     "duration_seconds": 47.27,
-    "file_size_bytes": 2970276,
+    "file_size_bytes": 2969430,
     "mean_volume_db": -25.3,
     "max_volume_db": -10.9,
     "black_segments_detected": 0,
@@ -27,5 +27,5 @@
     ]
   },
   "failures": [],
-  "generated_at": "2026-12-21T10:17:16.655536+00:00"
+  "generated_at": "2026-12-22T09:58:09.314199+00:00"
 }
